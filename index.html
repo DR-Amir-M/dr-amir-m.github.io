@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تست تشخیص فانتزی‌های Hotwife و Cuckold برای مردان</title>
+    <style>
+        body {
+            font-family: 'Tahoma', sans-serif;
+            background-color: #121212;
+            color: #e0e0e0;
+            margin: 20px;
+            padding: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+            direction: rtl;
+            text-align: right;
+        }
+
+        h1 {
+            text-align: center;
+            color: #9b59b6;
+        }
+
+        /* دکمه‌های radio را مخفی می‌کنیم */
+        input[type="radio"] {
+            appearance: none;
+            -webkit-appearance: none;
+            background-color: #2c2c2c;
+            border: 2px solid #9b59b6;
+            padding: 8px;
+            border-radius: 50%;
+            display: inline-block;
+            position: relative;
+            cursor: pointer;
+            width: 20px;
+            height: 20px;
+            vertical-align: middle;
+            margin-left: 10px;
+            transition: all 0.3s ease;
+            margin-bottom: 10px;
+        }
+
+        /* زمانی که انتخاب شده باشد */
+        input[type="radio"]:checked {
+            background-color: #9b59b6;
+            box-shadow: 0 0 0 4px rgba(155, 89, 182, 0.3);
+        }
+
+        /* حالت hover */
+        input[type="radio"]:hover {
+            box-shadow: 0 0 0 3px rgba(155, 89, 182, 0.5);
+        }
+
+        /* متن کنار radio */
+        input[type="radio"]+br,
+        input[type="radio"]::after {
+            color: #d7bde2;
+            font-size: 16px;
+        }
+
+        .warning {
+            background-color: #2c1a2e;
+            border: 1px solid #4a2a4e;
+            padding: 10px;
+            margin-bottom: 20px;
+            text-align: center;
+            font-weight: bold;
+            color: #d7bde2;
+        }
+
+        form {
+            background-color: #1e1e1e;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(155, 89, 182, 0.3);
+        }
+
+        .question {
+            margin-bottom: 15px;
+            border-bottom: 1px solid #333;
+            padding-bottom: 10px;
+            display: none;
+        }
+
+        .question.active {
+            display: block;
+        }
+
+        .question label {
+            display: inline-block;
+            margin-left: 10px;
+            color: #d7bde2;
+        }
+
+        .question input[type="radio"] {
+            accent-color: #9b59b6;
+        }
+
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: #9b59b6;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #8e44ad;
+        }
+
+        button:disabled {
+            background-color: #555;
+            cursor: not-allowed;
+        }
+
+        #results {
+            margin-top: 30px;
+            background-color: #1e1e1e;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(155, 89, 182, 0.3);
+            display: none;
+        }
+
+        #results h2 {
+            text-align: center;
+            color: #9b59b6;
+        }
+
+        #results ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        #results li {
+            margin-bottom: 10px;
+            font-size: 16px;
+            color: #e0e0e0;
+        }
+
+        .percentage {
+            font-weight: bold;
+            color: #9b59b6;
+        }
+
+        #contact {
+            text-align: center;
+            margin-top: 20px;
+            color: #d7bde2;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>تست تشخیص فانتزی‌های Hotwife و Cuckold</h1>
+    <div class="warning">این تست فقط برای مردان طراحی شده است. لطفاً با صداقت به سؤالات پاسخ دهید تا نتایج دقیق باشد.
+    </div>
+
+    <form id="quizForm">
+        <!-- فانتزی 1: Storytelling about exes or encounters (ارتباطی و کمتر صریح) -->
+        <div class="question" id="q1">
+            <p>1. آیا فکر می‌کنید شنیدن داستان‌های گذشته همسرتان درباره روابط عاطفی‌اش با افراد دیگر برای شما جذاب است
+            </p>
+            <input type="radio" name="q1" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q1" value="2"> مخالف<br>
+            <input type="radio" name="q1" value="3"> خنثی<br>
+            <input type="radio" name="q1" value="4"> موافق<br>
+            <input type="radio" name="q1" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q2">
+            <p>2. آیا تصور می‌کنید اگر همسرتان جزئیاتی از تجربیات گذشته‌اش با شرکای سابق به اشتراک بگذارد،
+                می‌تواند حسادت پنهان برای شما ایجاد کند؟</p>
+            <input type="radio" name="q2" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q2" value="2"> مخالف<br>
+            <input type="radio" name="q2" value="3"> خنثی<br>
+            <input type="radio" name="q2" value="4"> موافق<br>
+            <input type="radio" name="q2" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q3">
+            <p>3. آیا دوست دارید همسرتان داستان‌های جنسی با نفر سوم را با جزئیات برایتان بگوید؟</p>
+            <input type="radio" name="q3" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q3" value="2"> مخالف<br>
+            <input type="radio" name="q3" value="3"> خنثی<br>
+            <input type="radio" name="q3" value="4"> موافق<br>
+            <input type="radio" name="q3" value="5"> کاملاً موافق
+        </div>
+
+        <!-- فانتزی 2: Wife on solo date with bull -->
+        <div class="question" id="q4">
+            <p>4. آیا فکر می‌کنید اجازه دادن به همسرتان برای گذراندن وقت تنها با دوستان یا افراد جدید می‌تواند به
+                رابطه شما کمک کند؟</p>
+            <input type="radio" name="q4" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q4" value="2"> مخالف<br>
+            <input type="radio" name="q4" value="3"> خنثی<br>
+            <input type="radio" name="q4" value="4"> موافق<br>
+            <input type="radio" name="q4" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q5">
+            <p>5. آیا تصور بیرون رفتن همسرتان به تنهایی با کسی، حتی اگر منجر به تجربیات جدید شود، برای شما هیجان‌انگیز
+                است؟</p>
+            <input type="radio" name="q5" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q5" value="2"> مخالف<br>
+            <input type="radio" name="q5" value="3"> خنثی<br>
+            <input type="radio" name="q5" value="4"> موافق<br>
+            <input type="radio" name="q5" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q6">
+            <p>6. آیا علاقه دارید همسرتان تنها با نفر سوم بیرون برود و شب با واژن پر از اسپرم برگردد؟</p>
+            <input type="radio" name="q6" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q6" value="2"> مخالف<br>
+            <input type="radio" name="q6" value="3"> خنثی<br>
+            <input type="radio" name="q6" value="4"> موافق<br>
+            <input type="radio" name="q6" value="5"> کاملاً موافق
+        </div>
+
+        <!-- فانتزی 3: Overnight stay with bull -->
+        <div class="question" id="q7">
+            <p>7. آیا باور دارید که گذراندن شب‌های جدا از همسرتان می‌تواند به تازه ماندن رابطه کمک کند؟</p>
+            <input type="radio" name="q7" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q7" value="2"> مخالف<br>
+            <input type="radio" name="q7" value="3"> خنثی<br>
+            <input type="radio" name="q7" value="4"> موافق<br>
+            <input type="radio" name="q7" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q8">
+            <p>8. آیا تصور همسرتان که شب را بیرون از خانه می‌گذراند، احساس امنیت شما را به چالش می‌کشد؟
+            </p>
+            <input type="radio" name="q8" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q8" value="2"> مخالف<br>
+            <input type="radio" name="q8" value="3"> خنثی<br>
+            <input type="radio" name="q8" value="4"> موافق<br>
+            <input type="radio" name="q8" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q9">
+            <p>9. آیا علاقه دارید همسرتان شب را با نفر سوم بگذراند و صبح با نشانه‌های جنسی برگردد؟</p>
+            <input type="radio" name="q9" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q9" value="2"> مخالف<br>
+            <input type="radio" name="q9" value="3"> خنثی<br>
+            <input type="radio" name="q9" value="4"> موافق<br>
+            <input type="radio" name="q9" value="5"> کاملاً موافق
+        </div>
+
+        <!-- فانتزی 4: Public exhibitionism -->
+        <div class="question" id="q10">
+            <p>10. آیا فکر می‌کنید نمایش عشق شما و همسرتان جلوی نفر سوم می‌تواند پیوند شما سه نفر را قوی‌تر کند؟</p>
+            <input type="radio" name="q10" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q10" value="2"> مخالف<br>
+            <input type="radio" name="q10" value="3"> خنثی<br>
+            <input type="radio" name="q10" value="4"> موافق<br>
+            <input type="radio" name="q10" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q11">
+            <p>11. آیا تصور همسرتان که در مکان عمومی رفتار جسورانه‌ای دارد، برای شما جذاب است یا ناراحت‌کننده؟</p>
+            <input type="radio" name="q11" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q11" value="2"> مخالف<br>
+            <input type="radio" name="q11" value="3"> خنثی<br>
+            <input type="radio" name="q11" value="4"> موافق<br>
+            <input type="radio" name="q11" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q12">
+            <p>12. آیا علاقه دارید همسرتان در مکان عمومی بدنش را نشان دهد و برای غریبه‌ها عشوه‌گری کند؟</p>
+            <input type="radio" name="q12" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q12" value="2"> مخالف<br>
+            <input type="radio" name="q12" value="3"> خنثی<br>
+            <input type="radio" name="q12" value="4"> موافق<br>
+            <input type="radio" name="q12" value="5"> کاملاً موافق
+        </div>
+
+        <!-- فانتزی 5: Rate my wife/posting pics -->
+        <div class="question" id="q13">
+            <p>13. آیا به اشتراک گذاشتن عکس‌های مشترک در شبکه‌های اجتماعی برای شما جذاب است؟</p>
+            <input type="radio" name="q13" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q13" value="2"> مخالف<br>
+            <input type="radio" name="q13" value="3"> خنثی<br>
+            <input type="radio" name="q13" value="4"> موافق<br>
+            <input type="radio" name="q13" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q14">
+            <p>14. آیا تصور دریافت بازخورد از دیگران درباره ظاهر همسرتان برای شما جالب است؟</p>
+            <input type="radio" name="q14" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q14" value="2"> مخالف<br>
+            <input type="radio" name="q14" value="3"> خنثی<br>
+            <input type="radio" name="q14" value="4"> موافق<br>
+            <input type="radio" name="q14" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q15">
+            <p>15. آیا علاقه دارید عکس‌های برهنه همسرتان را آنلاین پست کنید تا دیگران نظر دهند؟</p>
+            <input type="radio" name="q15" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q15" value="2"> مخالف<br>
+            <input type="radio" name="q15" value="3"> خنثی<br>
+            <input type="radio" name="q15" value="4"> موافق<br>
+            <input type="radio" name="q15" value="5"> کاملاً موافق
+        </div>
+
+        <!-- فانتزی 6: Webcam/online sharing -->
+        <div class="question" id="q16">
+            <p>16. آیا استفاده از ویدیوکال با نفر سوم می‌تواند به تنوع رابطه کمک کند؟</p>
+            <input type="radio" name="q16" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q16" value="2"> مخالف<br>
+            <input type="radio" name="q16" value="3"> خنثی<br>
+            <input type="radio" name="q16" value="4"> موافق<br>
+            <input type="radio" name="q16" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q17">
+            <p>17. آیا به اشتراک گذاشتن آنلاین لحظات خصوصی با همسرتان برای شما هیجان‌انگیز است؟</p>
+            <input type="radio" name="q17" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q17" value="2"> مخالف<br>
+            <input type="radio" name="q17" value="3"> خنثی<br>
+            <input type="radio" name="q17" value="4"> موافق<br>
+            <input type="radio" name="q17" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q18">
+            <p>18. آیا علاقه دارید همسرتان در وب با غریبه‌ها رابطه جنسی مجازی داشته باشد؟</p>
+            <input type="radio" name="q18" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q18" value="2"> مخالف<br>
+            <input type="radio" name="q18" value="3"> خنثی<br>
+            <input type="radio" name="q18" value="4"> موافق<br>
+            <input type="radio" name="q18" value="5"> کاملاً موافق
+        </div>
+
+        <!-- فانتزی 7: Losing wife in bet or to bully -->
+        <div class="question" id="q19">
+            <p>19. آیا بازی‌های شرط‌بندی در مورد همسرتان در رابطه می‌تواند هیجان انگیز باشد؟</p>
+            <input type="radio" name="q19" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q19" value="2"> مخالف<br>
+            <input type="radio" name="q19" value="3"> خنثی<br>
+            <input type="radio" name="q19" value="4"> موافق<br>
+            <input type="radio" name="q19" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q20">
+            <p>20. آیا تصور از دست دادن همسرتان در شرط‌بندی، حتی اگر موقتی باشد، برای شما جذاب است؟</p>
+            <input type="radio" name="q20" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q20" value="2"> مخالف<br>
+            <input type="radio" name="q20" value="3"> خنثی<br>
+            <input type="radio" name="q20" value="4"> موافق<br>
+            <input type="radio" name="q20" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q21">
+            <p>21. آیا علاقه دارید همسرتان را در شرط‌بندی، ببازید و او با برنده رابطه جنسی داشته باشد؟</p>
+            <input type="radio" name="q21" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q21" value="2"> مخالف<br>
+            <input type="radio" name="q21" value="3"> خنثی<br>
+            <input type="radio" name="q21" value="4"> موافق<br>
+            <input type="radio" name="q21" value="5"> کاملاً موافق
+        </div>
+
+        <!-- فانتزی 8: Watching wife with bull (voyeurism) -->
+        <div class="question" id="q22">
+            <p>22. آیا مشاهده پنهانی لحظات خصوصی همسرتان با دیگران برای شما جذاب است؟</p>
+            <input type="radio" name="q22" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q22" value="2"> مخالف<br>
+            <input type="radio" name="q22" value="3"> خنثی<br>
+            <input type="radio" name="q22" value="4"> موافق<br>
+            <input type="radio" name="q22" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q23">
+            <p>23. آیا تصور تماشای همسرتان در تعاملات نزدیک با کسی برای شما جذاب است؟</p>
+            <input type="radio" name="q23" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q23" value="2"> مخالف<br>
+            <input type="radio" name="q23" value="3"> خنثی<br>
+            <input type="radio" name="q23" value="4"> موافق<br>
+            <input type="radio" name="q23" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q24">
+            <p>24. آیا علاقه دارید همسرتان را در حال رابطه جنسی کامل با نفر سوم ببینید، در حالی که او از لذت شدید جیغ
+                می‌زند و شما فقط تماشا می‌کنید؟</p>
+            <input type="radio" name="q24" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q24" value="2"> مخالف<br>
+            <input type="radio" name="q24" value="3"> خنثی<br>
+            <input type="radio" name="q24" value="4"> موافق<br>
+            <input type="radio" name="q24" value="5"> کاملاً موافق
+        </div>
+
+        <!-- فانتزی 9: Threesome with bull -->
+        <div class="question" id="q25">
+            <p>25. آیا شرکت در فعالیت‌های گروهی جنسی با همسرتان می‌تواند رابطه را هیجان‌انگیزتر کند؟</p>
+            <input type="radio" name="q25" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q25" value="2"> مخالف<br>
+            <input type="radio" name="q25" value="3"> خنثی<br>
+            <input type="radio" name="q25" value="4"> موافق<br>
+            <input type="radio" name="q25" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q26">
+            <p>26. آیا تصور زندگی سه نفره با نفر سوم برای شما جذاب است؟</p>
+            <input type="radio" name="q26" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q26" value="2"> مخالف<br>
+            <input type="radio" name="q26" value="3"> خنثی<br>
+            <input type="radio" name="q26" value="4"> موافق<br>
+            <input type="radio" name="q26" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q27">
+            <p>27. آیا علاقه دارید در سکس سه نفره شرکت کنید که نفر سوم سکس کامل با همسرتان داشته باشد ولی شما فقط اجازه
+                دارید از دهان همسرتان استفاده کنید؟</p>
+            <input type="radio" name="q27" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q27" value="2"> مخالف<br>
+            <input type="radio" name="q27" value="3"> خنثی<br>
+            <input type="radio" name="q27" value="4"> موافق<br>
+            <input type="radio" name="q27" value="5"> کاملاً موافق
+        </div>
+
+        <!-- فانتزی 10: Humiliation (verbal, small penis) -->
+        <div class="question" id="q28">
+            <p>28. آیا انتقاد سازنده در رابطه می‌تواند به رشد شخصی کمک کند؟</p>
+            <input type="radio" name="q28" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q28" value="2"> مخالف<br>
+            <input type="radio" name="q28" value="3"> خنثی<br>
+            <input type="radio" name="q28" value="4"> موافق<br>
+            <input type="radio" name="q28" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q29">
+            <p>29. آیا شنیدن مقایسه‌های کلامی شما با مردان دیگر در هنگام سکس با همسرتان برای شما جذاب است؟</p>
+            <input type="radio" name="q29" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q29" value="2"> مخالف<br>
+            <input type="radio" name="q29" value="3"> خنثی<br>
+            <input type="radio" name="q29" value="4"> موافق<br>
+            <input type="radio" name="q29" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q30">
+            <p>30. آیا علاقه دارید همسرتان و نفر سوم شما را به خاطر کوچک بودن آلتتان مسخره کنند؟</p>
+            <input type="radio" name="q30" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q30" value="2"> مخالف<br>
+            <input type="radio" name="q30" value="3"> خنثی<br>
+            <input type="radio" name="q30" value="4"> موافق<br>
+            <input type="radio" name="q30" value="5"> کاملاً موافق
+        </div>
+
+        <!-- فانتزی 11: Chastity cage/denial -->
+        <div class="question" id="q31">
+            <p>31. آیا کنترل تمایلات جنسی در رابطه می‌تواند به صمیمیت بیشتر منجر شود؟</p>
+            <input type="radio" name="q31" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q31" value="2"> مخالف<br>
+            <input type="radio" name="q31" value="3"> خنثی<br>
+            <input type="radio" name="q31" value="4"> موافق<br>
+            <input type="radio" name="q31" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q32">
+            <p>32. آیا محروم ماندن موقتی از سکس، هیجان پنهان شما را افزایش می‌دهد؟</p>
+            <input type="radio" name="q32" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q32" value="2"> مخالف<br>
+            <input type="radio" name="q32" value="3"> خنثی<br>
+            <input type="radio" name="q32" value="4"> موافق<br>
+            <input type="radio" name="q32" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q33">
+            <p>33. آیا علاقه دارید آلت شما در چستیتی قفل شود در حالی که همسرتان با نفر سوم رابطه دارد؟</p>
+            <input type="radio" name="q33" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q33" value="2"> مخالف<br>
+            <input type="radio" name="q33" value="3"> خنثی<br>
+            <input type="radio" name="q33" value="4"> موافق<br>
+            <input type="radio" name="q33" value="5"> کاملاً موافق
+        </div>
+
+        <!-- فانتزی 12: Condom for cuck, bareback for bull -->
+        <div class="question" id="q34">
+            <p>34. آیا داشتن مرز در فانتزی های جنسی می‌تواند خوب باشد؟</p>
+            <input type="radio" name="q34" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q34" value="2"> مخالف<br>
+            <input type="radio" name="q34" value="3"> خنثی<br>
+            <input type="radio" name="q34" value="4"> موافق<br>
+            <input type="radio" name="q34" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q35">
+            <p>35. آیا مقایسه مردان غریبه با شما توسط همسرتان برای شما جذاب است؟</p>
+            <input type="radio" name="q35" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q35" value="2"> مخالف<br>
+            <input type="radio" name="q35" value="3"> خنثی<br>
+            <input type="radio" name="q35" value="4"> موافق<br>
+            <input type="radio" name="q35" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q36">
+            <p>36. آیا علاقه دارید شما همیشه از کاندوم استفاده کنید اما نفر سوم همیشه بدون کاندوم با همسرتان رابطه داشته
+                باشد؟</p>
+            <input type="radio" name="q36" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q36" value="2"> مخالف<br>
+            <input type="radio" name="q36" value="3"> خنثی<br>
+            <input type="radio" name="q36" value="4"> موافق<br>
+            <input type="radio" name="q36" value="5"> کاملاً موافق
+        </div>
+
+        <!-- فانتزی 13: BBC or big cock -->
+        <div class="question" id="q37">
+            <p>37. به نظر شما آیا بزرگ بودن آلت مردانه در تجربیات جنسی می‌تواند رابطه را تازه نگه دارد؟</p>
+            <input type="radio" name="q37" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q37" value="2"> مخالف<br>
+            <input type="radio" name="q37" value="3"> خنثی<br>
+            <input type="radio" name="q37" value="4"> موافق<br>
+            <input type="radio" name="q37" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q38">
+            <p>38. آیا مقایسه اندازه‌ آلت شما با بقیه مردان، حس بی ارزشی به شما می‌دهد؟</p>
+            <input type="radio" name="q38" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q38" value="2"> مخالف<br>
+            <input type="radio" name="q38" value="3"> خنثی<br>
+            <input type="radio" name="q38" value="4"> موافق<br>
+            <input type="radio" name="q38" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q39">
+            <p>39. آیا علاقه دارید همسرتان با یک نفر سوم دارای آلت سیاه بزرگ دخول عمیق داشته باشد؟</p>
+            <input type="radio" name="q39" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q39" value="2"> مخالف<br>
+            <input type="radio" name="q39" value="3"> خنثی<br>
+            <input type="radio" name="q39" value="4"> موافق<br>
+            <input type="radio" name="q39" value="5"> کاملاً موافق
+        </div>
+
+        <!-- فانتزی 14: Blindfolded scenarios -->
+        <div class="question" id="q40">
+            <p>40. آیا بازی‌های حسی مانند چشم‌بند می‌تواند برای شما جذاب باشد؟</p>
+            <input type="radio" name="q40" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q40" value="2"> مخالف<br>
+            <input type="radio" name="q40" value="3"> خنثی<br>
+            <input type="radio" name="q40" value="4"> موافق<br>
+            <input type="radio" name="q40" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q41">
+            <p>41. آیا عدم آگاهی از هویت مردان در اتاق در لحظات خصوصی، هیجان پنهان شما را برمی‌انگیزد؟</p>
+            <input type="radio" name="q41" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q41" value="2"> مخالف<br>
+            <input type="radio" name="q41" value="3"> خنثی<br>
+            <input type="radio" name="q41" value="4"> موافق<br>
+            <input type="radio" name="q41" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q42">
+            <p>42. آیا علاقه دارید همسرتان چشم‌بند بزند و یک مرد با او سکس داشته باشد بدون اینکه همسرتان بداند آن مرد
+                کیست؟</p>
+            <input type="radio" name="q42" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q42" value="2"> مخالف<br>
+            <input type="radio" name="q42" value="3"> خنثی<br>
+            <input type="radio" name="q42" value="4"> موافق<br>
+            <input type="radio" name="q42" value="5"> کاملاً موافق
+        </div>
+
+        <!-- فانتزی 15: Cleanup creampie -->
+        <div class="question" id="q43">
+            <p>43. آیا تمیز کردن همسرتان بعد سکس با نفر سوم برای شما جذاب است؟</p>
+            <input type="radio" name="q43" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q43" value="2"> مخالف<br>
+            <input type="radio" name="q43" value="3"> خنثی<br>
+            <input type="radio" name="q43" value="4"> موافق<br>
+            <input type="radio" name="q43" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q44">
+            <p>44. آیا آماده کردن همسرتان برای قرار جنسی با نفر سوم برای شما جذاب است؟</p>
+            <input type="radio" name="q44" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q44" value="2"> مخالف<br>
+            <input type="radio" name="q44" value="3"> خنثی<br>
+            <input type="radio" name="q44" value="4"> موافق<br>
+            <input type="radio" name="q44" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q45">
+            <p>45. آیا علاقه دارید پس از رابطه همسرتان با نفر سوم اسپرم او را از واژن همسرتان بخورید؟</p>
+            <input type="radio" name="q45" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q45" value="2"> مخالف<br>
+            <input type="radio" name="q45" value="3"> خنثی<br>
+            <input type="radio" name="q45" value="4"> موافق<br>
+            <input type="radio" name="q45" value="5"> کاملاً موافق
+        </div>
+
+        <!-- فانتزی 16: Breeding/creampie without protection -->
+        <div class="question" id="q46">
+            <p>46. آیا روابط بدون مرز می‌تواند به نزدیکی بیشتر با همسرتان منجر شود؟</p>
+            <input type="radio" name="q46" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q46" value="2"> مخالف<br>
+            <input type="radio" name="q46" value="3"> خنثی<br>
+            <input type="radio" name="q46" value="4"> موافق<br>
+            <input type="radio" name="q46" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q47">
+            <p>47. آیا تصور بارداری همسرتان از یک مرد دیگر برای شما جذاب است؟</p>
+            <input type="radio" name="q47" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q47" value="2"> مخالف<br>
+            <input type="radio" name="q47" value="3"> خنثی<br>
+            <input type="radio" name="q47" value="4"> موافق<br>
+            <input type="radio" name="q47" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q48">
+            <p>48. آیا علاقه دارید نفر سوم بدون کاندوم داخل همسرتان انزال کند کند؟</p>
+            <input type="radio" name="q48" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q48" value="2"> مخالف<br>
+            <input type="radio" name="q48" value="3"> خنثی<br>
+            <input type="radio" name="q48" value="4"> موافق<br>
+            <input type="radio" name="q48" value="5"> کاملاً موافق
+        </div>
+
+        <!-- فانتزی 17: Pegging or wife dominating cuck -->
+        <div class="question" id="q49">
+            <p>49. آیا سلطه همسرتان در رابطه با شما می‌تواند برای شما جذاب باشد؟</p>
+            <input type="radio" name="q49" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q49" value="2"> مخالف<br>
+            <input type="radio" name="q49" value="3"> خنثی<br>
+            <input type="radio" name="q49" value="4"> موافق<br>
+            <input type="radio" name="q49" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q50">
+            <p>50. آیا سلطه نفر سوم در رابطه با همسرتان میتواند برای شما جذاب باشد؟</p>
+            <input type="radio" name="q50" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q50" value="2"> مخالف<br>
+            <input type="radio" name="q50" value="3"> خنثی<br>
+            <input type="radio" name="q50" value="4"> موافق<br>
+            <input type="radio" name="q50" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q51">
+            <p>51. آیا علاقه دارید همسرتان با کمربند دیلدو که به خود بسته است وارد مقعد شما شود و به این شکل با شما سکس
+                داشته باشد، در حالی که از نفر سوم تعریف می‌کند؟</p>
+            <input type="radio" name="q51" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q51" value="2"> مخالف<br>
+            <input type="radio" name="q51" value="3"> خنثی<br>
+            <input type="radio" name="q51" value="4"> موافق<br>
+            <input type="radio" name="q51" value="5"> کاملاً موافق
+        </div>
+
+        <!-- فانتزی 18: Gangbang -->
+        <div class="question" id="q52">
+            <p>52. آیا تجربیات سکس گروهی می‌تواند به کشف جنبه‌های جدید رابطه کمک کند؟</p>
+            <input type="radio" name="q52" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q52" value="2"> مخالف<br>
+            <input type="radio" name="q52" value="3"> خنثی<br>
+            <input type="radio" name="q52" value="4"> موافق<br>
+            <input type="radio" name="q52" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q53">
+            <p>53. آیا تصور همسرتان با چندین نفر، هیجان پنهان شما را برمی‌انگیزد؟</p>
+            <input type="radio" name="q53" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q53" value="2"> مخالف<br>
+            <input type="radio" name="q53" value="3"> خنثی<br>
+            <input type="radio" name="q53" value="4"> موافق<br>
+            <input type="radio" name="q53" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q54">
+            <p>54. آیا علاقه دارید همسرتان در حال سکس با چندین مرد تماشا کنید؟</p>
+            <input type="radio" name="q54" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q54" value="2"> مخالف<br>
+            <input type="radio" name="q54" value="3"> خنثی<br>
+            <input type="radio" name="q54" value="4"> موافق<br>
+            <input type="radio" name="q54" value="5"> کاملاً موافق
+        </div>
+
+        <!-- فانتزی 19: Forced bi -->
+        <div class="question" id="q55">
+            <p>55. آیا تجربیات سکس همسرتان با نفر سوم مرزهای شما را گسترش دهد؟</p>
+            <input type="radio" name="q55" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q55" value="2"> مخالف<br>
+            <input type="radio" name="q55" value="3"> خنثی<br>
+            <input type="radio" name="q55" value="4"> موافق<br>
+            <input type="radio" name="q55" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q56">
+            <p>56. آیا اجبار کردن شما توسط همسرتان برای آوردن نفر سوم در رابطه برای شما جذاب است؟</p>
+            <input type="radio" name="q56" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q56" value="2"> مخالف<br>
+            <input type="radio" name="q56" value="3"> خنثی<br>
+            <input type="radio" name="q56" value="4"> موافق<br>
+            <input type="radio" name="q56" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q57">
+            <p>57. آیا علاقه دارید مجبور شوید آلت نفر سوم را مک بزنید تا برای همسرتان آماده شود؟</p>
+            <input type="radio" name="q57" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q57" value="2"> مخالف<br>
+            <input type="radio" name="q57" value="3"> خنثی<br>
+            <input type="radio" name="q57" value="4"> موافق<br>
+            <input type="radio" name="q57" value="5"> کاملاً موافق
+        </div>
+
+        <!-- فانتزی 20: Sissyfication -->
+        <div class="question" id="q58">
+            <p>58. آیا علاقه دارید نفر سوم شما را به یک سیسی تبدیل کند؟</p>
+            <input type="radio" name="q58" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q58" value="2"> مخالف<br>
+            <input type="radio" name="q58" value="3"> خنثی<br>
+            <input type="radio" name="q58" value="4"> موافق<br>
+            <input type="radio" name="q58" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q59">
+            <p>59. آیا پوشیدن لباس‌های زنانه، تمایلات شما را برمی‌انگیزد؟</p>
+            <input type="radio" name="q59" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q59" value="2"> مخالف<br>
+            <input type="radio" name="q59" value="3"> خنثی<br>
+            <input type="radio" name="q59" value="4"> موافق<br>
+            <input type="radio" name="q59" value="5"> کاملاً موافق
+        </div>
+        <div class="question" id="q60">
+            <p>60. آیا علاقه دارید لباس زنانه بپوشید و سیسی شوید در حالی که همسرتان با نفر سوم رابطه دارد؟</p>
+            <input type="radio" name="q60" value="1"> کاملاً مخالف<br>
+            <input type="radio" name="q60" value="2"> مخالف<br>
+            <input type="radio" name="q60" value="3"> خنثی<br>
+            <input type="radio" name="q60" value="4"> موافق<br>
+            <input type="radio" name="q60" value="5"> کاملاً موافق
+        </div>
+
+        <div class="navigation">
+            <button type="button" id="prevBtn" onclick="prevQuestion()" disabled>سؤال قبلی</button>
+            <button type="button" id="nextBtn" onclick="nextQuestion()" disabled>سؤال بعدی</button>
+            <button type="button" id="submitBtn" onclick="calculateResults()" style="display: none;">نمایش
+                نتایج</button>
+        </div>
+    </form>
+
+    <div id="results">
+        <h2>جمع‌بندی نتایج</h2>
+        <ul id="resultList"></ul>
+        <div id="contact">ارتباط با دکتر امیر محمدی: amirmohamadi22201@gmail.com</div>
+    </div>
+
+    <script>
+        const totalQuestions = 60;
+        let currentQuestion = 1;
+
+        const fantasies = [
+            'قصه‌گویی درباره روابط گذشته یا تجربه‌های جنسی',
+            'قرار انفرادی همسر با مرد دیگر',
+            'اقامت شبانه همسر با مرد دیگر',
+            'نمایش‌گری عمومی',
+            'امتیازدهی به همسر/اشتراک عکس‌ها',
+            'اشتراک‌گذاری آنلاین/وب‌کم',
+            'باختن همسر در شرط‌بندی یا به زورگو',
+            'تماشاگری (رابطه همسر با مرد دیگر)',
+            'سه‌نفره با مرد دیگر',
+            'تحقیر کلامی یا جنسی',
+            'قفس عفت/محرومیت جنسی',
+            'کاندوم برای کاکولد، بدون کاندوم برای مرد دیگر',
+            'آلت بزرگ یا مرد با آلت بزرگ',
+            'سناریوهای چشم‌بسته',
+            'تمیز کردن کریم‌پای',
+            'باروری/کریم‌پای بدون محافظت',
+            'پگینگ/سلطه همسر بر کاکولد',
+            'گنگ‌بنگ (رابطه گروهی)',
+            'دوجنس‌گرایی اجباری (توافقی)',
+            'زنانه‌سازی'
+        ];
+
+        function showQuestion() {
+            document.querySelectorAll('.question').forEach(q => q.classList.remove('active'));
+            document.getElementById(`q${currentQuestion}`).classList.add('active');
+
+            const prevBtn = document.getElementById('prevBtn');
+            const nextBtn = document.getElementById('nextBtn');
+            const submitBtn = document.getElementById('submitBtn');
+
+            prevBtn.disabled = currentQuestion === 1;
+            nextBtn.style.display = currentQuestion < totalQuestions ? 'block' : 'none';
+            submitBtn.style.display = currentQuestion === totalQuestions ? 'block' : 'none';
+
+            updateNextButton();
+        }
+
+        function updateNextButton() {
+            const nextBtn = document.getElementById('nextBtn');
+            const submitBtn = document.getElementById('submitBtn');
+            const radios = document.querySelectorAll(`#q${currentQuestion} input[type="radio"]`);
+            const isAnswered = Array.from(radios).some(r => r.checked);
+            if (currentQuestion < totalQuestions) {
+                nextBtn.disabled = !isAnswered;
+            } else {
+                submitBtn.disabled = !isAnswered;
+            }
+        }
+
+        function prevQuestion() {
+            if (currentQuestion > 1) {
+                currentQuestion--;
+                showQuestion();
+            }
+        }
+
+        function nextQuestion() {
+            if (currentQuestion < totalQuestions) {
+                currentQuestion++;
+                showQuestion();
+            }
+        }
+
+        // Event listeners for radio buttons
+        document.querySelectorAll('input[type="radio"]').forEach(radio => {
+            radio.addEventListener('change', updateNextButton);
+        });
+
+        function calculateResults() {
+            const form = document.getElementById('quizForm');
+            const results = document.getElementById('results');
+            const resultList = document.getElementById('resultList');
+            resultList.innerHTML = '';
+
+            let allAnswered = true;
+            for (let i = 1; i <= totalQuestions; i++) {
+                const radios = form.elements['q' + i];
+                if (!radios || !Array.from(radios).some(r => r.checked)) {
+                    allAnswered = false;
+                    break;
+                }
+            }
+
+            if (!allAnswered) {
+                alert('لطفاً به همه سؤالات پاسخ دهید.');
+                return;
+            }
+
+            for (let f = 0; f < 20; f++) {
+                const qIndex1 = f * 3 + 1;
+                const qIndex2 = f * 3 + 2;
+                const qIndex3 = f * 3 + 3;
+
+                let q1 = 0;
+                const radios1 = form.elements['q' + qIndex1];
+                for (const radio of radios1) {
+                    if (radio.checked) {
+                        q1 = parseInt(radio.value);
+                        break;
+                    }
+                }
+
+                let q2 = 0;
+                const radios2 = form.elements['q' + qIndex2];
+                for (const radio of radios2) {
+                    if (radio.checked) {
+                        q2 = parseInt(radio.value);
+                        break;
+                    }
+                }
+
+                let q3 = 0;
+                const radios3 = form.elements['q' + qIndex3];
+                for (const radio of radios3) {
+                    if (radio.checked) {
+                        q3 = parseInt(radio.value);
+                        break;
+                    }
+                }
+
+                const sum = q1 + q2 + q3;
+                const percentage = Math.round((sum / 15) * 100);
+                const li = document.createElement('li');
+                li.innerHTML = `${fantasies[f]}: <span class="percentage">${percentage}%</span> علاقه`;
+                resultList.appendChild(li);
+            }
+
+            results.style.display = 'block';
+            form.style.display = 'none';
+            window.scrollTo(0, results.offsetTop);
+        }
+
+        // Initialize
+        showQuestion();
+    </script>
+</body>
+
+</html>
